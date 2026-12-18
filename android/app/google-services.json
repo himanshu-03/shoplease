@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "275143600750",
+    "project_id": "rich-brace-cf6vf",
+    "storage_bucket": "rich-brace-cf6vf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:275143600750:android:6d1db96f5f1367a4ef947f",
+        "android_client_info": {
+          "package_name": "com.himanshu.shoplease"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "275143600750-kfu51k64mj84uiviarac3vt0vcb54fnt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.himanshu.shoplease",
+            "certificate_hash": "3a99a28a75ac2730fbb832097d50eb37f7634279"
+          }
+        },
+        {
+          "client_id": "275143600750-phpl78hu0btudq47qgg0731pgmibqfs5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByi_k6IzoxCcKyxNsl2_uBZY3kG89bVIE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "275143600750-phpl78hu0btudq47qgg0731pgmibqfs5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
